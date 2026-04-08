@@ -1,0 +1,21 @@
+{"properties": [{
+  "name": "app.jwt.secret",
+  "type": "java.lang.String",
+  "description": "JWT secret key for token generation and validation"
+}, {
+  "name": "app.jwt.expiration",
+  "type": "java.lang.Long",
+  "description": "JWT token expiration time in milliseconds"
+}, {
+  "name": "app.upload.dir",
+  "type": "java.lang.String",
+  "description": "Directory path for file uploads"
+}, {
+  "name": "app.mail.from",
+  "type": "java.lang.String",
+  "description": "Sender email address for notifications"
+}, {
+  "name": "app.frontend.url",
+  "type": "java.lang.String",
+  "description": "Frontend application URL for email links and CORS"
+}]}
